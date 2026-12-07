@@ -64,6 +64,16 @@ A fully functional, high-performance, full-stack e-commerce platform built with 
 6. Start Command: `npm start`
 7. Add all the environment variables from your local `.env` to the dashboard.
 
+### Seed sample products
+To add sample products to the database used by the backend, run this from the `backend` directory:
+
+```powershell
+$env:MONGODB_URI = "your MongoDB connection string"
+npm run seed:products
+```
+
+Set `MONGODB_URI` to the intended database before running. The script inserts 16 sample products across the storefront categories, skips products with matching titles and categories, and does not delete or overwrite existing products. Keep the connection string private.
+
 ### 3. Frontend Deployment (Vercel / Netlify)
 1. Go to [Vercel](https://vercel.com/) or [Netlify](https://netlify.com/) and import your GitHub repository.
 2. Set the Root Directory to `frontend`.
